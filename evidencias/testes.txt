@@ -1,0 +1,22 @@
+test_admin_expoe_hashes_a_qualquer_pessoa (__main__.TestAntes.test_admin_expoe_hashes_a_qualquer_pessoa) ... ok
+test_hash_md5_tem_32_caracteres_hex (__main__.TestAntes.test_hash_md5_tem_32_caracteres_hex) ... ok
+test_admin_acessa_e_nao_recebe_hash (__main__.TestDepois.test_admin_acessa_e_nao_recebe_hash) ... ok
+test_admin_com_token_adulterado_e_negado (__main__.TestDepois.test_admin_com_token_adulterado_e_negado) ... ok
+test_admin_sem_token_e_negado (__main__.TestDepois.test_admin_sem_token_e_negado) ... ok
+test_erro_devolve_mensagem_generica (__main__.TestDepois.test_erro_devolve_mensagem_generica) ... ok
+test_login_com_senha_errada (__main__.TestDepois.test_login_com_senha_errada) ... ok
+test_login_com_usuario_inexistente (__main__.TestDepois.test_login_com_usuario_inexistente) ... ok
+test_login_correto_devolve_token (__main__.TestDepois.test_login_correto_devolve_token) ... ok
+test_relatorio_normal_funciona (__main__.TestDepois.test_relatorio_normal_funciona) ... ok
+test_usuario_comum_nao_acessa_admin (__main__.TestDepois.test_usuario_comum_nao_acessa_admin) ... ok
+test_antes_tem_as_4_falhas (__main__.TestReteste.test_antes_tem_as_4_falhas) ... ok
+test_depois_corrigiu_as_4_falhas (__main__.TestReteste.test_depois_corrigiu_as_4_falhas) ... ok
+test_conferir_senha (__main__.TestSegredoESenha.test_conferir_senha) ... ok
+test_mesma_senha_gera_hashes_diferentes (__main__.TestSegredoESenha.test_mesma_senha_gera_hashes_diferentes) ... ok
+test_recusa_iniciar_sem_segredo (__main__.TestSegredoESenha.test_recusa_iniciar_sem_segredo) ... ok
+test_recusa_segredo_curto (__main__.TestSegredoESenha.test_recusa_segredo_curto) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 5.761s
+
+OK

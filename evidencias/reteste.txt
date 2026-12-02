@@ -1,0 +1,10 @@
+ACHADO                              ANTES     DEPOIS    
+--------------------------------------------------------
+F2  Segredo escrito no código       FALHA     OK        
+F3  Senha com MD5, sem salt         FALHA     OK        
+F4  /admin sem controle de acesso   FALHA     OK        
+F5  Erro expõe stack trace          FALHA     OK        
+--------------------------------------------------------
+F1  Dependências: rode  python auditoria.py  (pip-audit)
+
+Resultado: ANTES 0/4 corrigidos · DEPOIS 4/4 corrigidos
